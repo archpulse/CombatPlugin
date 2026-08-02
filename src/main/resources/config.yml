@@ -1,0 +1,39 @@
+language: auto
+# ====================================================== #
+#               CombatPlugin Configuration               #
+# ====================================================== #
+
+# Enable debug logging in console (helpful for testing combat triggers, command blocks & safe zone pushes)
+debug: false
+
+# Combat Timer Duration in seconds
+combat-timer-seconds: 20
+
+# Action Bar display message format while in combat
+# Placeholders: {time} - remaining combat seconds
+# Uses MiniMessage format (https://docs.advntr.dev/minimessage/format.html)
+actionbar:
+  enabled: true
+  text: "<red><bold>Combat</bold> - <yellow>{time}s</yellow>"
+
+# Command Restriction Settings
+commands:
+  # Whether to block commands during combat (all commands forbidden by default)
+  block-all: true
+  # Whitelisted commands allowed during combat (EMPTY by default per requirement)
+  whitelist: []
+  # Message sent to player when command is blocked
+  blocked-message: "<red>You cannot use commands while in combat!</red>"
+
+# Safe Zone Pushback Settings
+safezone:
+  # Enable pushing players back out of safe zones (requires WorldGuard if regions used)
+  pushback-enabled: true
+  # Pushback velocity multiplier (horizontal force)
+  pushback-force: 1.2
+  # Pushback upward velocity
+  pushback-upward: 0.3
+  # Message sent when player is pushed back from a safe zone
+  pushback-message: "<red>You cannot enter a safe zone while in combat!</red>"
+
+

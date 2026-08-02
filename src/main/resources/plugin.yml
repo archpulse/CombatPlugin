@@ -1,0 +1,12 @@
+name: CombatPlugin
+version: '${project.version}'
+main: com.example.combatplugin.CombatPlugin
+api-version: '1.21'
+description: Combat Plugin with CombatLogX Integration for Minecraft 1.21.11
+author: Antigravity
+softdepend: [CombatLogX, WorldGuard]
+commands:
+  combatplugin:
+    description: Main command for CombatPlugin
+    permission: combatplugin.admin
+    aliases: [cp]
